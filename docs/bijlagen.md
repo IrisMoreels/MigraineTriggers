@@ -23,7 +23,8 @@
 
 * User testing wave 1 (N=4)
   * [Protocol](../reports%20and%20protocols/Protocol%20-%20interview%20wave1.pdf)
-  * [Rapport](url)
+  * [Rapport](../reports%20and%20protocols/Rapport%20-%20interview%20wave1.pdf)
+  * [Ingevuld informed consent]() (toegang aanvragen)
     
 * User testing wave 2 (N=x)
   * [Protocol](url)

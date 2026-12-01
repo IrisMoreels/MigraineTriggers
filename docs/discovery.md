@@ -3,8 +3,8 @@
 ## Doestellingen
 Het doel van dit onderzoek is inzicht krijgen in de ervaringen, behoeften en moeilijkheden van mensen met migraine bij het herkennen en registreren van mogelijke migraine-triggers. Daarbij wordt onderzocht welke methoden er momenteel worden gebruikt; welke moeilijkheden ze ervaren en welke eigenschappen een toekomstige registratiemethode bruikbaarder kunnen maken.
 
-De centrale onderzoeksvraag van het rapport is: 
-Hoe herkennen en registreren mensen met migraine mogelijke migraine-triggers en welke behoeften en moeilijkheden ervaren ze bij ditproces?
+De centrale onderzoeksvraag van deze fase is: 
+Hoe herkennen en registreren mensen met migraine mogelijke migraine-triggers en welke behoeften en moeilijkheden ervaren ze bij dit proces?
 
 ## Materiaal & methoden
 #### Benchmark (N=10)
@@ -22,7 +22,7 @@ In totaal namen 22 respondenten deel. De vragen behandelen onder andere hun migr
 
 Er werd een stakeholder map opgesteld om de belangrijkste betrokken groepen te achterhalen.
 
-<figure>
+<figure style="text-align: center;">
   <img src="../img/Stakeholder map.png" alt="Stakeholder map" width="500">
   <figcaption><sub><em>Figuur 1: Stakeholder map</em></sub></figcaption>
 </figure>
